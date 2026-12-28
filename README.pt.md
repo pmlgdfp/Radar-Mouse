@@ -2,13 +2,15 @@
 
 O rato como num sistema de radar.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Radar-Mouse-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Radar-Mouse/releases/latest) · [Manual em PDF](manual/Radar-Mouse-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Radar-Mouse/total?label=downloads)
 
 ![Radar Mouse](images/radar-mouse.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Radar-Mouse-Quick.exe`](download/Radar-Mouse-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Radar-Mouse-Quick.exe`](https://github.com/pmlgdfp/Radar-Mouse/releases/latest/download/Radar-Mouse-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. Carrega na roda do rato para arrastar o mapa, e no botão direito para abrir o Radar Menu.
 
@@ -34,14 +36,14 @@ O **Radar Mouse** muda o que o rato faz no radar: a roda carregada arrasta o map
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Radar-Mouse/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Radar-Mouse-Quick.exe`](download/Radar-Mouse-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Radar-Mouse-Setup.exe`](download/Radar-Mouse-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Radar-Mouse.zip`](download/Radar-Mouse.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Radar-Mouse.dll`](download/Radar-Mouse.dll?raw=true) | Só o plugin. |
+| [`Radar-Mouse-Quick.exe`](https://github.com/pmlgdfp/Radar-Mouse/releases/latest/download/Radar-Mouse-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Radar-Mouse-Setup.exe`](https://github.com/pmlgdfp/Radar-Mouse/releases/latest/download/Radar-Mouse-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Radar-Mouse.zip`](https://github.com/pmlgdfp/Radar-Mouse/releases/latest/download/Radar-Mouse.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Radar-Mouse.dll`](https://github.com/pmlgdfp/Radar-Mouse/releases/latest/download/Radar-Mouse.dll) | Só o plugin. |
 
 ### Rápido
 
